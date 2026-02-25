@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# IDE files
+.idea/
+.vscode/
